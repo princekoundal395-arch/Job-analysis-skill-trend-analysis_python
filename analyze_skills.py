@@ -14,7 +14,6 @@ print()
 print("Step 2: Data Cleaning & Validation")
 print("-" * 40)
 
-# 2a) Check for missing values in each column
 print("Missing values per column (before cleaning):")
 print(data.isnull().sum())
 
